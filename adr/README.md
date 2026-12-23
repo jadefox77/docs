@@ -20,3 +20,4 @@ Each file records one decision: the context, what we chose, the alternatives and
 | [014](014-npc-model.md) | Four-tier NPC model with Ink dialogue | Accepted |
 | [015](015-world-scale.md) | Compact, dense districts with a big-world illusion | Accepted |
 | [016](016-online-modes.md) | Co-op first, then small competitive modes; battle royale deferred | Accepted |
+| [017](017-scripted-assets.md) | Claude-scripted environment assets allowed; text-to-3D still banned (amends 009, 011) | Accepted |
