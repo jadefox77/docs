@@ -10,6 +10,7 @@ Every asset that was not made from scratch for this game is listed here (ADR-009
 | 100STYLE motion capture: SwingShoulders, Proud, Neutral and HandsInPockets (walks, runs and standing) | Walking and quiet standing, fitted to our skeleton by `tools/blender/mocap.py` | Ian Mason, Sebastian Starke and Taku Komura | CC BY 4.0: credit is required in the game, as "The 100STYLE Dataset - Ian Mason", saying we changed it | https://www.ianxmason.com/100style/ | 2026-12-24 |
 | Map data for Ekosodin (roads and building outlines) | Layout of the street | OpenStreetMap contributors | ODbL: credit is required in the game | https://www.openstreetmap.org/copyright | 2026-12-23 |
 | Fira Sans, Medium and Italic | Subtitles and words on the screen | Mozilla, Carrois and Edenspiekermann | SIL Open Font License 1.1 (kept beside the font as `FiraSans-OFL.txt`) | https://github.com/mozilla/Fira | 2026-12-25 |
+| Ink, version of 16 November 2026 (commit 4011b8c), runtime and compiler | Reads the conversations in `Assets/Game/Story` (ADR-014) | inkle Ltd | MIT (kept as `Assets/Plugins/Ink/LICENSE.txt`; the notice must come with the game) | https://github.com/inkle/ink | 2026-12-25 |
 
 ## Made by our own scripts
 
